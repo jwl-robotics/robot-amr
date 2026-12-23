@@ -19,7 +19,7 @@ setup(
     maintainer='Jin Wei Lim',
     maintainer_email='jinweilim22@hotmail.com',
     description='Top-level bringup launch files for the AMR stack',
-    license='MIT',
+    license='Apache-2.0',
     entry_points={
         'console_scripts': [],
     },

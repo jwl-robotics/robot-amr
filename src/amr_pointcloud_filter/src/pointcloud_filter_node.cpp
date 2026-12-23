@@ -1,5 +1,5 @@
-// Copyright 2025 AMR Stack Authors
-// Licensed under Apache-2.0
+// Copyright 2026 Jin Wei Lim
+// SPDX-License-Identifier: Apache-2.0
 //
 // Implementation of the multi-stage PCL pointcloud filter node.
 // Pipeline order: voxel downsample -> range gate -> ground removal -> outlier removal.

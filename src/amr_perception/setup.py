@@ -15,7 +15,7 @@ setup(
     maintainer='Jin Wei Lim',
     maintainer_email='jinweilim22@hotmail.com',
     description='Perception pipeline for warehouse AMR',
-    license='MIT',
+    license='Apache-2.0',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [

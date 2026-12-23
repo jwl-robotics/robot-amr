@@ -309,4 +309,7 @@ The GitHub Actions pipeline (`.github/workflows/ci.yml`) runs three jobs on ever
 
 ## License
 
-MIT
+Copyright 2026 Jin Wei Lim. Licensed under [Apache-2.0](LICENSE).
+
+The camera detector runs Ultralytics YOLOv8, which is installed separately and licensed under
+AGPL-3.0. If you distribute or host a build that includes it, the AGPL applies to that build.

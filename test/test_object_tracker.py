@@ -1,5 +1,5 @@
-# Copyright 2025 AMR Stack Authors
-# Licensed under MIT
+# Copyright 2026 Jin Wei Lim
+# SPDX-License-Identifier: Apache-2.0
 #
 # Unit tests for amr_perception.tracking_logic -- the Tracker the
 # object_tracker node runs.  No ROS runtime required.

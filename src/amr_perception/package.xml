@@ -5,7 +5,7 @@
   <version>0.1.0</version>
   <description>Perception pipeline for warehouse AMR: obstacle detection, camera detection, sensor fusion, object tracking</description>
   <maintainer email="jinweilim22@hotmail.com">Jin Wei Lim</maintainer>
-  <license>MIT</license>
+  <license>Apache-2.0</license>
 
   <buildtool_depend>ament_python</buildtool_depend>
 

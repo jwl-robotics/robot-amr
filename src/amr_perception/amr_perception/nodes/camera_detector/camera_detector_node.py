@@ -1,5 +1,5 @@
-# Copyright 2025 AMR Stack Authors
-# Licensed under Apache-2.0
+# Copyright 2026 Jin Wei Lim
+# SPDX-License-Identifier: Apache-2.0
 #
 # 2D camera-based object detection node for the AMR perception pipeline.
 # Subscribes to raw camera images, runs YOLOv8 inference for warehouse-

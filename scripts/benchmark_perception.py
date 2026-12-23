@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# Copyright 2025 AMR Stack Authors
-# Licensed under MIT
+# Copyright 2026 Jin Wei Lim
+# SPDX-License-Identifier: Apache-2.0
 #
 # Standalone benchmark script for the obstacle detector perception pipeline.
 # Generates synthetic point clouds (random clusters on a ground plane) and

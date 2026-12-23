@@ -1,5 +1,5 @@
-// Copyright 2025 AMR Stack Authors
-// Licensed under Apache-2.0
+// Copyright 2026 Jin Wei Lim
+// SPDX-License-Identifier: Apache-2.0
 //
 // Pointcloud filter node header for the AMR platform.
 // Provides a configurable PCL processing pipeline: voxel downsampling,

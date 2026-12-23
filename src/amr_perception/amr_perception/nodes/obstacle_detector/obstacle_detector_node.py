@@ -1,5 +1,5 @@
-# Copyright 2025 AMR Stack Authors
-# Licensed under Apache-2.0
+# Copyright 2026 Jin Wei Lim
+# SPDX-License-Identifier: Apache-2.0
 #
 # 3D obstacle detection node for the AMR perception pipeline.
 # Subscribes to filtered point clouds, performs Euclidean clustering via

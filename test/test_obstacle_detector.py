@@ -1,5 +1,5 @@
-# Copyright 2025 AMR Stack Authors
-# Licensed under MIT
+# Copyright 2026 Jin Wei Lim
+# SPDX-License-Identifier: Apache-2.0
 #
 # Unit tests for the obstacle detector logic.
 # These tests exercise the pure functions (pointcloud parsing, classification,

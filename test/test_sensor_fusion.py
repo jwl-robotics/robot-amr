@@ -1,5 +1,5 @@
-# Copyright 2025 AMR Stack Authors
-# Licensed under MIT
+# Copyright 2026 Jin Wei Lim
+# SPDX-License-Identifier: Apache-2.0
 #
 # Unit tests for amr_perception.fusion_logic -- the association, merging and
 # projection code the sensor_fusion node runs.  No ROS runtime required.
