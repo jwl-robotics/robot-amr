@@ -124,7 +124,7 @@ ros2-amr/
 
 ```bash
 # Clone
-git clone https://github.com/jwl-robotics/ros2-amr-stack.git && cd ros2-amr-stack
+git clone https://github.com/jwl-robotics/ros2-amr.git && cd ros2-amr
 
 # Build and run with Docker
 cp .env.example .env
