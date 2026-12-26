@@ -1,6 +1,6 @@
-# ros2_amr_stack
+# ros2-amr
 
-**Full-stack autonomous mobile robot demo for warehouse environments**
+**Full-stack autonomous mobile robot in a simulated warehouse**
 
 ![Warehouse AMR — simulation and live-built SLAM map](docs/hero.gif)
 
@@ -91,7 +91,7 @@ A ROS 2 Humble project demonstrating a complete perception, SLAM, and navigation
 ## Project Structure
 
 ```
-ros2_amr_stack/
+ros2-amr/
 +-- .github/workflows/ci.yml    # GitHub Actions CI (build, lint, test)
 +-- docker/
 |   +-- Dockerfile               # Multi-stage build (ROS Humble + deps)

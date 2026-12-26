@@ -33,13 +33,13 @@ jobs:
           file: docker/Dockerfile
           push: false
           load: true
-          tags: ros2-amr-stack:ci
+          tags: ros2-amr:ci
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
       - name: Verify colcon build inside container
         run: |
-          docker run --rm ros2-amr-stack:ci bash -c \
+          docker run --rm ros2-amr:ci bash -c \
             "source /opt/ros/humble/setup.bash && \
              cd /ros2_ws && \
              rm -rf build install log && \
@@ -107,7 +107,7 @@ jobs:
           file: docker/Dockerfile
           push: false
           load: true
-          tags: ros2-amr-stack:ci
+          tags: ros2-amr:ci
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
@@ -115,7 +115,7 @@ jobs:
         run: |
           docker run --rm \
             -v ${{ github.workspace }}/test:/ros2_ws/test \
-            ros2-amr-stack:ci bash -c \
+            ros2-amr:ci bash -c \
             "source /opt/ros/humble/setup.bash && \
              source /ros2_ws/install/setup.bash && \
              pip install pytest && \
