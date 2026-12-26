@@ -1,4 +1,4 @@
-# ros2-amr
+# robot-amr
 
 **Full-stack autonomous mobile robot in a simulated warehouse**
 
@@ -91,7 +91,7 @@ A ROS 2 Humble project demonstrating a complete perception, SLAM, and navigation
 ## Project Structure
 
 ```
-ros2-amr/
+robot-amr/
 +-- .github/workflows/ci.yml    # GitHub Actions CI (build, lint, test)
 +-- docker/
 |   +-- Dockerfile               # Multi-stage build (ROS Humble + deps)
@@ -124,7 +124,7 @@ ros2-amr/
 
 ```bash
 # Clone
-git clone https://github.com/jwl-robotics/ros2-amr.git && cd ros2-amr
+git clone https://github.com/jwl-robotics/robot-amr.git && cd robot-amr
 
 # Build and run with Docker
 cp .env.example .env

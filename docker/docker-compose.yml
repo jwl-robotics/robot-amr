@@ -1,6 +1,6 @@
 services:
   amr:
-    container_name: ros2-amr
+    container_name: robot-amr
     build:
       context: ../.
       dockerfile: docker/Dockerfile
